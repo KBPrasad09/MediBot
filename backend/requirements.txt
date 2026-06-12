@@ -1,0 +1,9 @@
+docling
+qdrant-client
+fastembed
+transformers
+sentence-transformers
+groq
+python-dotenv
+fastapi
+uvicorn[standard]
